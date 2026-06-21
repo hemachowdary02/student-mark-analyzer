@@ -1,0 +1,92 @@
+/* Reset default browser spacing so layout is predictable */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Center everything on the page and set a clean base font */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* Style the main page title */
+h1 {
+    color: #2c3e50;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Container that holds all 5 student rows, with spacing around it */
+.input-section {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    margin-bottom: 25px;
+}
+
+/* Each name+mark row, spaced apart with a gap between the two inputs */
+.student-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+/* Remove extra margin from the last row so spacing looks even */
+.student-row:last-child {
+    margin-bottom: 0;
+}
+
+/* Neat, consistent styling for all input boxes */
+input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* Highlight the input box being typed in */
+input:focus {
+    outline: none;
+    border-color: #3498db;
+}
+
+/* Style the Analyze button to stand out and feel clickable */
+#analyzeBtn {
+    padding: 12px 30px;
+    background-color: #3498db;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 25px;
+}
+
+/* Darken the button slightly on hover for visual feedback */
+#analyzeBtn:hover {
+    background-color: #2980b9;
+}
+
+/* Nice card-style box for displaying the results */
+#result {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    min-height: 50px;
+    text-align: center;
+    color: #2c3e50;
+}
